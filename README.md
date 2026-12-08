@@ -2,8 +2,7 @@
 
 [![Reproduction checks](https://github.com/ZJY-HSBL/AFlow-Repro/actions/workflows/ci.yml/badge.svg)](https://github.com/ZJY-HSBL/AFlow-Repro/actions/workflows/ci.yml)
 
-**AFlow (ICLR 2025 Oral): faithful source reproduction and independent evaluation.**  
-**AFlow（ICLR 2025 Oral）：原始源码复现与独立实验验证。**
+AFlow (ICLR 2025 Oral) reproduction and evaluation. / AFlow 源码复现与实验。
 
 [ICLR 2025 paper / 正式论文](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5492ecbce4439401798dcd2c90be94cd-Abstract-Conference.html) · [OpenReview](https://openreview.net/forum?id=z5uVAKwmjf) · [Official source / 官方源码](https://github.com/FoundationAgents/AFlow) · [Original README / 官方说明](docs/UPSTREAM_README.md)
 
@@ -15,7 +14,7 @@
 
 ## Research goal / 研究目标
 
-AFlow optimizes code-represented Agent workflows through search, task execution, and experience feedback. **First reproduce the original code and experiments; only then study modifications.**
+AFlow optimizes code-represented Agent workflows through search, task execution, and experience feedback.
 
 AFlow 通过搜索、任务执行与经验反馈来优化代码表示的 Agent 工作流。本仓库首先保持官方核心算法不变，复现其工作流优化与基准评测，再开展改进研究。
 
