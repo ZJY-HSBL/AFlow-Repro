@@ -115,6 +115,9 @@ python tools/plot_results.py --input workspace/MBPP/workflows/results.json \
 
 No fabricated plots or paper-sourced results are presented as measurements. Real experiments must record checkpoint and dataset checksums, model/decoding parameters, search budget, seeds, raw trajectories and error cases.
 
+<details>
+<summary>Earlier baseline and evaluator results / 基线与评测器验证</summary>
+
 ### Measured MBPP CPU baseline / 实测开源模型基线
 
 ![Measured 6-task MBPP baseline](experiments/mbpp-cpu-160/scores.svg)
@@ -137,6 +140,8 @@ Keeping the **same 6 validation prompts**, identical model checkpoint, evaluator
 - 20 reference implementations scored 20/20 through the original AFlow MBPP grading semantics under isolated Docker (this is an **oracle sanity check**, never an LLM score). [Evidence](experiments/original-data/mbpp_oracle_20.json).
 - The author's 1,538-file historical search archive was also verified once ([SHA256 manifest](experiments/original-data/author_trajectories_provenance.json)); these archived trajectories are not newly run optimization experiments.
 - Automated tests additionally enforce exact original Git blob checksums for all 102 upstream text files.
+
+</details>
 
 ### v0.3.0 — Original optimizer closed-loop and real proposal feasibility / 原始优化器闭环与真实提案检查
 
